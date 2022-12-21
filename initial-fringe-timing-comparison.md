@@ -1,4 +1,4 @@
-(scratch notes for now until more proper comparison
+(scratch notes for now until more proper comparison)
 
 ```
 (mapping) [staniewi@aurora fringe_hawaii]$ echo $OMP_NUM_THREADS
